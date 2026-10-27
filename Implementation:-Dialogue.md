@@ -42,7 +42,7 @@ garonic,oh ok.
 * You only need to specify the CharacterID of the speaker when in the first line of when the speaker changes! Leave blank otherwise. The dialogue player only needs to be told who is speaking when the speaker updates.
 * Write NONE as the CharacterID if the line (and the ones following it until the next stated CharacterID) are not spoken by a character. This is great for things like signposts or paper notes.
 * The CharacterID for any character needs to be consistently written across all dialogue files!
-* The use of quotation marks in the above sample is purely to make sure the system doesn't break when it sees quotes, they are not a requirement of the system. You should stick to only using quotation marks when the speaker is quoting someone.
+* The use of quotation marks in the above sample is not a constant. Quotation marks are only used to make sure that special punctuation characters (like commas and other quotation marks!) don't break the file. Remember, a comma in a CSV separates a value, so you surround the whole value with quotes to use a comma.
 
 # Implementation
 
