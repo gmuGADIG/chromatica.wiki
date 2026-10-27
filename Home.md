@@ -1,6 +1,4 @@
-This is the Chromatica GitHub wiki. Documentation for implementation is available here!
-
-[Go to the Directory](#Directory)
+This is the Chromatica GitHub wiki. Documentation for implementation is available here! Use the sidebar to the right to navigate to other pages.
 
 
 # Project Structure Overview
@@ -23,5 +21,3 @@ res://
 │  
 └── world  - - - - - Has subfolders for other non-character things in levels, like the camera, decorations, or interactables.
 ```
-# Directory
-* [Dialogue Implementation](https://github.com/gmuGADIG/chromatica/wiki/Implementation:-Dialogue)
