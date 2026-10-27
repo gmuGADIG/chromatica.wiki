@@ -43,6 +43,7 @@ garonic,oh ok.
 * Write NONE as the CharacterID if the line (and the ones following it until the next stated CharacterID) are not spoken by a character. This is great for things like signposts or paper notes.
 * The CharacterID for any character needs to be consistently written across all dialogue files!
 * The use of quotation marks in the above sample is not a constant. Quotation marks are only used to make sure that special punctuation characters (like commas and other quotation marks!) don't break the file. Remember, a comma in a CSV separates a value, so you surround the whole value with quotes to use a comma.
+* You can use all kinds of [cool formatting stuff](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html) in your dialogue, as seen in the above example.
 
 # Implementation
 
