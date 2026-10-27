@@ -19,7 +19,7 @@ Each row of this table (not counting the header) get treated as separate lines o
 | | "[wave]Wait, is that a[/wave] [shake amp=30.0]dead body?[/shake]" |
 | egg | No. |
 | garonic | oh ok. |
-```
+
 
 ## Dialogue CSV (Plaintext)
 
@@ -36,13 +36,12 @@ garonic,Hi guys! Did you guys know that you can [color=#FF0000]talk in colors![/
 ,"[wave]Wait, is that a[/wave] [shake amp=30.0]dead body?[/shake]"
 egg,No.
 garonic,oh ok.
+```
 
 ## Formatting notes
 * You only need to specify the CharacterID of the speaker when in the first line of when the speaker changes! Leave blank otherwise. The dialogue player only needs to be told who is speaking when the speaker updates.
 * Write NONE as the CharacterID if the line (and the ones following it until the next stated CharacterID) are not spoken by a character. This is great for things like signposts or paper notes.
 * The CharacterIDs need to be consistently written across all dialogue files!
-
-```
 
 # Implementation
 
