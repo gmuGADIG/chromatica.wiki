@@ -24,4 +24,4 @@ res://
 └── world  - - - - - Has subfolders for other non-character things in levels, like the camera, decorations, or interactables.
 ```
 # Directory
-* Dialogue Implementation
+* [Dialogue Implementation](https://github.com/gmuGADIG/chromatica/wiki/Implementation:-Dialogue)
