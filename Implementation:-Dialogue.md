@@ -10,14 +10,16 @@ Each row of this table (not counting the header) get treated as separate lines o
 
 | CharacterID | Dialogue |
 | --- | --- |
-| Fitzgerald | I am some guy talking about text |
-| | sometimes I do not explicitly state my character ID |
-| | Just use the previous ID in that case |
-| | "If I'm feeling particularly mean, I even put in commas that you need to deal with" |
-| | "When special characters are involved, the value is wrapped in quotes" |
-| | """Fish seven""" |
-| NONE | "This will be a special character ID for when there is no character portrait, just a dialogue box" |
-| | Birch trees be like ""ohoho my bark is peeling""" |```
+| fih | I am some guy talking about text |
+| | "Even better, I pause when I have punctuation in my text. Wow! Isn’t that so cool?" |
+| | "I’m going to waste your time now. Whatever you do, don’t press the next line button again. Chromatica, am I right? What’s the deal with it? I hear that it’s a game about watching paint dry. Sound boring. I’m more of a fish guy myself. Some would even call me the King Fisher. Far superior game if I do say so my-" |
+| NONE | *gunshots* |
+| egg | This is what happens to people that ask Ethan about the status of the fish tasks. |
+| garonic | Hi guys! Did you guys know that you can [color=#FF0000]talk in colors![/color] wow! [s]dont[/s] [u]look[/u] at the [i]awesome[/i] [b]formatting![/b] |
+| | "[wave]Wait, is that a[/wave] [shake amp=30.0]dead body?[/shake]" |
+| egg | No. |
+| garonic | oh ok. |
+```
 
 ## Dialogue CSV (Plaintext)
 
@@ -25,14 +27,21 @@ Each row of this text file is the same thing as each row of the above table.
 
 ```
 CharacterID,Dialogue
-Fitzgerald,I am some guy talking about text
-,sometimes I do not explicitly state my character ID
-,Just use the previous ID in that case
-,"If I'm feeling particularly mean, I even put in commas that you need to deal with"
-,"When special characters are involved, the value is wrapped in quotes"
-,"""Fish seven"""
-NONE,"This will be a special character ID for when there is no character portrait, just a dialogue box"
-,"Birch trees be like ""ohoho my bark is peeling"""
+fih,I am some guy talking about text
+,"Even better, I pause when I have punctuation in my text. Wow! Isn’t that so cool?"
+,"I’m going to waste your time now. Whatever you do, don’t press the next line button again. Chromatica, am I right? What’s the deal with it? I hear that it’s a game about watching paint dry. Sound boring. I’m more of a fish guy myself. Some would even call me the King Fisher. Far superior game if I do say so my-"
+NONE,*gunshots*
+egg,This is what happens to people that ask Ethan about the status of the fish tasks.
+garonic,Hi guys! Did you guys know that you can [color=#FF0000]talk in colors![/color] wow! [s]dont[/s] [u]look[/u] at the [i]awesome[/i] [b]formatting![/b]
+,"[wave]Wait, is that a[/wave] [shake amp=30.0]dead body?[/shake]"
+egg,No.
+garonic,oh ok.
+
+## Formatting notes
+* You only need to specify the CharacterID of the speaker when in the first line of when the speaker changes! Leave blank otherwise. The dialogue player only needs to be told who is speaking when the speaker updates.
+* Write NONE as the CharacterID if the line (and the ones following it until the next stated CharacterID) are not spoken by a character. This is great for things like signposts or paper notes.
+* The CharacterIDs need to be consistently written across all dialogue files!
+
 ```
 
 # Implementation
