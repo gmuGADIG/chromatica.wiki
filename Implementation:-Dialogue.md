@@ -37,6 +37,8 @@ NONE,"This will be a special character ID for when there is no character portrai
 
 # Implementation
 
+## Importing the file
+
 After following the above format and creating your CSV, you'll want to put it in the game directory. Chromatica stores dialogue at this address:
 `chromatica\systems\dialogue\data`. The file containing the conversation should be given an appropriate file name that indicates what it's about and who is in it. Conversations should also be organized into subfolders within the `data` folder depending on which area of the game (domains, hub village) they take place in.
 
@@ -44,6 +46,18 @@ At this point you can open up Godot. The first thing you'll want to do is find t
 <img align="left" width="360" height="260" alt="image" src="https://github.com/user-attachments/assets/aa1f8240-d9cf-4fa5-822d-122e6dd6a6ab" />
 
 <img width="360" height="278" alt="image" src="https://github.com/user-attachments/assets/0084ec01-e89a-44e2-a1aa-6b6b8f14198e" />
+
+## Checking the NPC Data
+
+We have a system called NPCData. When the dialogue player sees what you wrote in the CharacterID column, it checks its internal list of in-game characters (including their names and portraits) to display them properly. If every character who speaks in your conversation has already been set up in the dialogue system, you can skip this section! Otherwise, you'll need to quickly define them.
+
+Let's take a look at an example NPC. Take a look at `temp/fih.tres`. In the inspector, you'll see that this NPC is simply defined by a world sprite, a dialogue portrait sprite, and a name. 
+
+So, to define an NPC that hasn't yet been set up, go to the folder `character/npc/`. Right click the folder and hit "Create new", then "Resource". In the popup window, search NPCData. Name the new file the same thing as the CharacterID that represents this character in the script. Then fill out their proper name (as would appear in the dialogue box name tag), and throw in whatever placeholder sprites you'd like for both of the sprite fields.
+
+Lastly, you'll need to inform the dialogue player that this character actually exists. Open the scene `ui/dialogue/dialogue.tscn` and select the root node DialoguePlayer. At the top of the inspector you'll see "Npc Id Table". This table has two columns: One with the CharacterID as specified in your table, and another with a link to the NPCData file you just created. Hit the "Add Key/Value Pair" button and add this information. Save the scene.
+
+## Testing your conversation
 
 Now it's time to test the file in-game. To do so, we'll make use of a demo scene that will let you quickly load in your file. In the FileSystem, look for `temp/test_csvparser.tscn` and open it up. This scene has only a handful of nodes:
 
@@ -56,4 +70,4 @@ When the scene starts, the TestScripts node orders the DialogueStarter to begin 
 
 Click on the DialogueStarter. In the top of the Inspector window in the top right, you'll see that it has a variable called "Dialogue Csv" that you can edit. You can type in the path of your CSV file, but instead click on the file button to the right to search for it. Select your file from the file picker, save the scene, run it, and you'll see your dialogue in game!
 
-TODO NPCData
+If anything's not working, feel free to ask either programming leads. Just ping us on Discord, include any error messages you get.
