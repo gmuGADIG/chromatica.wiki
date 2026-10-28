@@ -73,7 +73,6 @@ Now it's time to test the file in-game. To do so, we'll make use of a demo scene
 
 * The scene root, TestScripts, holding the `test_csvparser.gd` script that connects everything in the scene together
 * A label with a brief description of what the scene does
-* A button that returns to the title screen
 * A DialogueStarter node, a custom type we created for you to easily load your script in.
 
 When the scene starts, the TestScripts node orders the DialogueStarter to begin playing its dialogue. The DialogueStarter summons the game's dialogue box and feeds it your CSV file, scanned and formatted specifically for the game.
