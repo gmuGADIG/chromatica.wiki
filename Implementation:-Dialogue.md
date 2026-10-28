@@ -52,7 +52,7 @@ garonic,oh ok.
 After following the above format and creating your CSV, you'll want to put it in the game directory. Chromatica stores dialogue at this address:
 `chromatica\systems\dialogue\data`. The file containing the conversation should be given an appropriate file name that indicates what it's about and who is in it. Conversations should also be organized into subfolders within the `data` folder depending on which area of the game (domains, hub village) they take place in.
 
-At this point you can open up Godot. The first thing you'll want to do is find the CSV file you just added in the bottom left FileSystem panel. Select it, then go to the top left Import panel. Change the "Import As" setting to "Keep File (exported as is)". We do this because by default, the engine assumes CSV files are part of a broader "CSV Translation" feature that we aren't using. The conversation will not appear in an exported build if you don't change from the default setting!
+At this point you can open up Godot. The first thing you'll want to do is find the CSV file you just added in the bottom left FileSystem panel. Select it, then go to the top left Import panel. Change the "Import As" setting to "Keep File (exported as is)", then hit Reimport. We do this because by default, the engine assumes CSV files are part of a broader "CSV Translation" feature that we aren't using. The conversation will not appear in an exported build if you don't change from the default setting!
 <img align="left" width="360" height="260" alt="image" src="https://github.com/user-attachments/assets/aa1f8240-d9cf-4fa5-822d-122e6dd6a6ab" />
 
 <img width="360" height="278" alt="image" src="https://github.com/user-attachments/assets/0084ec01-e89a-44e2-a1aa-6b6b8f14198e" />
