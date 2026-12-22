@@ -6,7 +6,7 @@ For starters, you're going to need to format your dialogue. All dialogue is stor
 
 ## Dialogue CSV (Table)
 
-Each row of this table (not counting the header) get treated as separate lines of dialogue that show one at a time in order in the dialogue box. Note that you only need to specify the speaker is when the speaker *changes*. 
+Each row of this table (not counting the header) get treated as separate lines of dialogue that show one at a time in order in the dialogue box. Note that you only need to specify the speaker when the speaker *changes*. 
 
 | CharacterID | Dialogue |
 | --- | --- |
